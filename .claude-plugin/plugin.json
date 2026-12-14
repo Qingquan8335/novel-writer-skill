@@ -1,0 +1,8 @@
+{
+  "name": "novel-writer",
+  "version": "1.1.0",
+  "description": "中文小说创作助手（设定守门员）：续写、润色、去AI味、审稿、设定冲突检查，并提供项目文件读取、机械扫描与带读回校验的安全写入工具。",
+  "author": { "name": "novel-writer" },
+  "license": "MIT",
+  "keywords": ["novel", "fiction", "chinese", "writing", "mcp", "skill"]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "novel-writer": {
+      "command": "python3",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/server/novel_writer_mcp.py"]
+    }
+  }
+}

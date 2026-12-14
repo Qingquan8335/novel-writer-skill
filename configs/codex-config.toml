@@ -1,0 +1,4 @@
+[mcp_servers.novel-writer]
+command = "python3"
+args = ["/ABSOLUTE/PATH/novel-writer-plugin/server/novel_writer_mcp.py"]
+env = { NOVEL_WRITER_ROOT = "/ABSOLUTE/PATH/to/your-novel-folder" }

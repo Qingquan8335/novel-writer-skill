@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="780" viewBox="0 0 1280 780" role="img">
+<title>红黄绿区权限与 L1/L2/L3 通道</title>
+<rect width="1280" height="780" fill="#f7f2e9"/>
+<rect x="24" y="24" width="1232" height="732" rx="0" fill="none" stroke="#d9cbb6" stroke-width="1"/>
+<text x="64" y="84" font-family="'Noto Serif SC','Songti SC','STSong','SimSun',serif" font-size="40" font-weight="700" fill="#26221c" text-anchor="start">核心机制</text>
+<text x="64" y="122" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="20" font-weight="400" fill="#6f6659" text-anchor="start">红黄绿区权限 × L1 / L2 / L3 通道 —— AI 能做什么、按什么流程做，先说清楚。</text>
+<line x1="64" y1="146" x2="1216" y2="146" stroke="#d9cbb6" stroke-width="1"/>
+<polygon points="64,142 68,146 64,150 60,146" fill="#7c3f52"/>
+<text x="64" y="192" font-family="'Noto Serif SC','Songti SC','STSong','SimSun',serif" font-size="20" font-weight="700" fill="#7c3f52" text-anchor="start">一</text>
+<text x="104" y="192" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="24" font-weight="700" fill="#26221c" text-anchor="start">红黄绿区权限</text>
+<text x="1216" y="192" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="400" fill="#6f6659" text-anchor="end">先看区域，再决定 AI 的权限</text>
+<rect x="64" y="216" width="368" height="196" rx="12" fill="#fffdf7" stroke="#d9cbb6" stroke-width="1"/>
+<rect x="64" y="216" width="368" height="10" rx="5" fill="#9c4a3c"/>
+<circle cx="100" cy="268" r="11" fill="#9c4a3c"/>
+<text x="124" y="282" font-family="'Noto Serif SC','Songti SC','STSong','SimSun',serif" font-size="34" font-weight="700" fill="#26221c" text-anchor="start">红区</text>
+<text x="96" y="324" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="400" fill="#6f6659" text-anchor="start">核心设定 · 人物生死 · 主线走向</text>
+<line x1="96" y1="344" x2="400" y2="344" stroke="#d9cbb6" stroke-width="1"/>
+<text x="96" y="374" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="20" font-weight="700" fill="#9c4a3c" text-anchor="start">无作者指令或正史依据，必须阻断</text>
+<text x="96" y="400" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#6f6659" text-anchor="start">例：主角身世、关键人物存亡、世界观根基</text>
+<rect x="456" y="216" width="368" height="196" rx="12" fill="#fffdf7" stroke="#d9cbb6" stroke-width="1"/>
+<rect x="456" y="216" width="368" height="10" rx="5" fill="#a97a2c"/>
+<circle cx="492" cy="268" r="11" fill="#a97a2c"/>
+<text x="516" y="282" font-family="'Noto Serif SC','Songti SC','STSong','SimSun',serif" font-size="34" font-weight="700" fill="#26221c" text-anchor="start">黄区</text>
+<text x="488" y="324" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="400" fill="#6f6659" text-anchor="start">重要但可调整的内容</text>
+<line x1="488" y1="344" x2="792" y2="344" stroke="#d9cbb6" stroke-width="1"/>
+<text x="488" y="374" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="20" font-weight="700" fill="#a97a2c" text-anchor="start">先提案，等作者确认再执行</text>
+<text x="488" y="400" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#6f6659" text-anchor="start">例：新增重要支线、调整关键道具用途</text>
+<rect x="848" y="216" width="368" height="196" rx="12" fill="#fffdf7" stroke="#d9cbb6" stroke-width="1"/>
+<rect x="848" y="216" width="368" height="10" rx="5" fill="#5c7050"/>
+<circle cx="884" cy="268" r="11" fill="#5c7050"/>
+<text x="908" y="282" font-family="'Noto Serif SC','Songti SC','STSong','SimSun',serif" font-size="34" font-weight="700" fill="#26221c" text-anchor="start">绿区</text>
+<text x="880" y="324" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="400" fill="#6f6659" text-anchor="start">表达润色 · 格式校对</text>
+<line x1="880" y1="344" x2="1184" y2="344" stroke="#d9cbb6" stroke-width="1"/>
+<text x="880" y="374" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="20" font-weight="700" fill="#5c7050" text-anchor="start">可直接执行，交付前六维自检</text>
+<text x="880" y="400" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#6f6659" text-anchor="start">例：去 AI 味、标点与格式校对</text>
+<text x="64" y="476" font-family="'Noto Serif SC','Songti SC','STSong','SimSun',serif" font-size="20" font-weight="700" fill="#7c3f52" text-anchor="start">二</text>
+<text x="104" y="476" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="24" font-weight="700" fill="#26221c" text-anchor="start">L1 / L2 / L3 通道</text>
+<text x="1216" y="476" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="400" fill="#6f6659" text-anchor="end">任务越重，流程越完整</text>
+<rect x="64" y="500" width="368" height="168" rx="12" fill="#fffdf7" stroke="#d9cbb6" stroke-width="1"/>
+<text x="96" y="562" font-family="'Noto Serif SC','Songti SC','STSong','SimSun',serif" font-size="38" font-weight="700" fill="#7c3f52" text-anchor="start">L1</text>
+<text x="168" y="562" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="26" font-weight="700" fill="#26221c" text-anchor="start">轻量</text>
+<rect x="310" y="540" width="22" height="8" rx="4" fill="#7c3f52"/>
+<rect x="340" y="540" width="22" height="8" rx="4" fill="#d9cbb6"/>
+<rect x="370" y="540" width="22" height="8" rx="4" fill="#d9cbb6"/>
+<text x="96" y="602" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="20" font-weight="400" fill="#26221c" text-anchor="start">润色去 AI 味 · 校对</text>
+<text x="96" y="634" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="400" fill="#6f6659" text-anchor="start">快速处理，保留原意与事实</text>
+<rect x="456" y="500" width="368" height="168" rx="12" fill="#fffdf7" stroke="#d9cbb6" stroke-width="1"/>
+<text x="488" y="562" font-family="'Noto Serif SC','Songti SC','STSong','SimSun',serif" font-size="38" font-weight="700" fill="#7c3f52" text-anchor="start">L2</text>
+<text x="560" y="562" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="26" font-weight="700" fill="#26221c" text-anchor="start">标准</text>
+<rect x="702" y="540" width="22" height="8" rx="4" fill="#7c3f52"/>
+<rect x="732" y="540" width="22" height="8" rx="4" fill="#7c3f52"/>
+<rect x="762" y="540" width="22" height="8" rx="4" fill="#d9cbb6"/>
+<text x="488" y="602" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="20" font-weight="400" fill="#26221c" text-anchor="start">续写 · 补丁式修改</text>
+<text x="488" y="634" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="400" fill="#6f6659" text-anchor="start">先读上下文与设定账，再下笔</text>
+<rect x="848" y="500" width="368" height="168" rx="12" fill="#fffdf7" stroke="#d9cbb6" stroke-width="1"/>
+<text x="880" y="562" font-family="'Noto Serif SC','Songti SC','STSong','SimSun',serif" font-size="38" font-weight="700" fill="#7c3f52" text-anchor="start">L3</text>
+<text x="952" y="562" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="26" font-weight="700" fill="#26221c" text-anchor="start">重型</text>
+<rect x="1094" y="540" width="22" height="8" rx="4" fill="#7c3f52"/>
+<rect x="1124" y="540" width="22" height="8" rx="4" fill="#7c3f52"/>
+<rect x="1154" y="540" width="22" height="8" rx="4" fill="#7c3f52"/>
+<text x="880" y="602" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="20" font-weight="400" fill="#26221c" text-anchor="start">红区决策 · 新书建档</text>
+<text x="880" y="634" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="400" fill="#6f6659" text-anchor="start">完整建档与冲突检查，作者拍板</text>
+<text x="640" y="724" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="400" fill="#7c3f52" text-anchor="middle">所有通道最终都过红黄绿区检查；作者始终是最终决策者。</text>
+</svg>

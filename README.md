@@ -464,7 +464,7 @@ python3 server/novel_writer_mcp.py --help
 
 ## 📱 Android / Gemini OAuth 组件（5.2 新增）
 
-想在手机上用？`android/` 提供 Termux 部署：OAuth 2.1 authorization code + PKCE、metadata discovery、DCR、本地授权确认页、refresh token，让 Gemini 网页端 / App 通过 HTTPS MCP 连接手机上的小说文件夹。部署步骤详见 `ANDROID.md` 与 `android/README-ANDROID-QUICKSTART.md`。
+想在手机上用？`android/` 提供 Termux 部署：OAuth 2.1 authorization code + PKCE、metadata discovery、DCR、本地授权确认页、refresh token，让 Gemini 网页端 / App 通过 HTTPS MCP 连接手机上的小说文件夹。部署步骤详见 `ANDROID.md` 与 `android/README-ANDROID-QUICKSTART.md`；日常运行、停止重启、日志排查、备份恢复见 [📱 安卓端维护手册（Termux）](docs/安卓端维护手册.md)。
 
 > ⚠️ **风险自负**：该组件会把本地文件夹通过隧道暴露为网络服务。Token 与 OAuth 凭据在安装时本地随机生成，请妥善保管、只用 HTTPS、不要把凭据发给任何人。部署前请自行审计 `android/install.sh` 与 `server/novel_writer_mcp.py`，作者不对部署后果负责。
 
@@ -527,6 +527,7 @@ novel-writer-skill/
 ├── server/                  # MCP 服务器（纯标准库）
 ├── configs/                 # 六个客户端的配置示例
 ├── android/                 # Android 部署脚本与快速上手
+├── docs/                    # 安卓端维护手册（Termux 日常运维）
 └── tests/                   # 服务器与 HTTP/OAuth 测试
 ```
 
